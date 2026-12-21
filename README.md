@@ -1,25 +1,32 @@
-![xItsSotox en letras marfil sobre un fondo grafito, junto a una composición de bloques en verde lima](docs/assets/portada.png)
+# xItsSotox
 
-# Soy Soto
+**Soy Soto. Hago webs para comunidades y plugins para Minecraft Java.**
 
-**Desarrollo web y plugins para Minecraft Java.**
+Me gusta trabajar en los dos lados de un servidor. Armar la web que alguien abre antes de entrar y crear las misiones, los rangos o los clanes que encuentra cuando ya está jugando.
 
-Me gusta armar algo, probarlo con jugadores y ajustar lo que se siente raro o cuesta entender. Trabajo entre Java, JavaScript y Linux.
+[Abrir NightMC ↗](https://cesarglez11-ux.github.io/NightMc-Apply-Web/) · [Ver el portafolio web en el repo ↗](docs/)
 
----
+## Lo que he construido
 
-### Proyectos
+![Ilustración con una ficha de postulaciones a la izquierda y un mapa de sistemas de Survival OP a la derecha](assets/taller.webp)
 
-#### NightMC · Web de postulaciones
+### NightMC · Postulaciones
 
-Una web de postulaciones que hice para una comunidad de Minecraft. [Abrir proyecto ↗](https://cesarglez11-ux.github.io/NightMc-Apply-Web/)
+Hice una web para que los jugadores de NightMC tuvieran un lugar donde postularse al equipo. El formulario reúne las preguntas de la postulación en una sola página.
 
-#### Plugins para Survival OP
+### Survival OP · Plugins
 
-Clanes, misiones, rangos y pase de batalla. También hice el editor visual y de precios de la tienda de ZotherMC.
+Trabajé en cuatro sistemas que el jugador se encuentra dentro del servidor. Los de **clanes** y **misiones** cubren el juego en grupo y los objetivos. Los **rangos** y el **pase de batalla** dan estructura a la progresión.
 
----
+<details>
+<summary>Ver también el editor de tienda</summary>
 
-`Java` · `JavaScript` · `Node.js` · `HTML/CSS` · `SQLite` · `Linux`
+Para ZotherMC hice un editor web que permite personalizar la tienda y cambiar los precios de los productos.
 
-[Ver el código del portafolio web ↗](docs/)
+</details>
+
+## Cómo trabajo
+
+Antes de dar algo por terminado, me pongo en el lugar de quien lo va a usar. En la web eso es abrir el formulario y recorrerlo. En Minecraft es entrar al servidor y probar el sistema dentro del juego.
+
+Uso **Java** para los plugins y **JavaScript, Node.js, HTML y CSS** para la web. Mi entorno de trabajo es **Linux**.
