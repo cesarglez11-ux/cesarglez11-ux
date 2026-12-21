@@ -1,23 +1,25 @@
-![Taller nocturno en pixel art, con un monitor encendido y un sendero entre pinos](assets/banner.png)
+![xItsSotox en letras marfil sobre un fondo grafito, junto a una composición de bloques en verde lima](docs/assets/portada.png)
 
-# Qué onda, soy Soto
+# Soy Soto
 
-**Hago plugins para Minecraft Java y webs para comunidades de juego.**
+**Desarrollo web y plugins para Minecraft Java.**
 
-Me gusta seguir una idea desde que está en papel hasta que alguien puede usarla en el server. A veces eso significa diseñar una plaza de intercambio. Otras veces, programar el plugin o hacer el panel desde el que se configura todo.
+Me gusta armar algo, probarlo con jugadores y ajustar lo que se siente raro o cuesta entender. Trabajo entre Java, JavaScript y Linux.
 
-## Proyectos
+---
 
-| Proyecto | Qué hice |
-| --- | --- |
-| **ZotherMC · Tienda** | Escaparate de Survival OP con un editor para cambiar la portada, el catálogo y los precios. Incluye vista previa de escritorio y móvil. |
-| **ZotherMC · Plugins** | Sistemas de clanes, misiones, rangos y pase de batalla para Survival OP. |
-| **NightMC · Postulaciones** | Una web de postulaciones que hice para la comunidad de Minecraft. [Ver proyecto](https://cesarglez11-ux.github.io/NightMc-Apply-Web/) |
+### Proyectos
 
-## Con qué trabajo
+#### NightMC · Web de postulaciones
 
-`Java` · `JavaScript` · `Node.js` · `Express` · `SQLite` · `HTML/CSS` · `Linux`
+Una web de postulaciones que hice para una comunidad de Minecraft. [Abrir proyecto ↗](https://cesarglez11-ux.github.io/NightMc-Apply-Web/)
 
-Ahora estoy afinando el editor de ZotherMC y probando el flujo de compra y entrega en Minecraft.
+#### Plugins para Survival OP
 
-[Ver mis repositorios](https://github.com/cesarglez11-ux?tab=repositories)
+Clanes, misiones, rangos y pase de batalla. También hice el editor visual y de precios de la tienda de ZotherMC.
+
+---
+
+`Java` · `JavaScript` · `Node.js` · `HTML/CSS` · `SQLite` · `Linux`
+
+[Ver el código del portafolio web ↗](docs/)
